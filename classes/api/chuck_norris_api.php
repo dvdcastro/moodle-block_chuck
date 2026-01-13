@@ -20,7 +20,7 @@
  * Singleton class for fetching jokes from the Chuck Norris API.
  *
  * @package    block_chuck
- * @copyright  2025
+ * @copyright  2026 David Castro
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
@@ -32,7 +32,7 @@ defined('MOODLE_INTERNAL') || die();
  * Chuck Norris API client singleton
  *
  * @package    block_chuck
- * @copyright  2025
+ * @copyright  2026 David Castro
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 class chuck_norris_api {
@@ -139,7 +139,6 @@ class chuck_norris_api {
         $response = curl_exec($curl);
         $httpcode = curl_getinfo($curl, CURLINFO_HTTP_CODE);
         $error = curl_error($curl);
-        curl_close($curl);
 
         if ($error || $httpcode !== 200) {
             debugging('Error fetching Chuck Norris categories: ' . ($error ?: 'HTTP ' . $httpcode));

@@ -18,7 +18,7 @@
  * Helper functions for block_chuck
  *
  * @package    block_chuck
- * @copyright  2025
+ * @copyright  2026 David Castro
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
@@ -30,7 +30,7 @@ defined('MOODLE_INTERNAL') || die();
  * Helper class for block_chuck
  *
  * @package    block_chuck
- * @copyright  2025
+ * @copyright  2026 David Castro
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 class helper {

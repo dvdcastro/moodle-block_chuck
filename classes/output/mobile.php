@@ -18,7 +18,7 @@
  * Mobile output class for Chuck Norris Jokes Block
  *
  * @package    block_chuck
- * @copyright  2025
+ * @copyright  2026 David Castro
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
@@ -35,7 +35,7 @@ use block_chuck\helper;
 /**
  * Mobile output class for Chuck Norris Jokes Block
  *
- * @copyright  2025
+ * @copyright  2026 David Castro
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 class mobile {

@@ -18,7 +18,7 @@
  * Version details for Chuck Norris Jokes Block
  *
  * @package    block_chuck
- * @copyright  2025
+ * @copyright  2026 David Castro
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
@@ -29,3 +29,4 @@ $plugin->requires  = 2024100100;        // Requires Moodle 4.5+.
 $plugin->component = 'block_chuck';     // Full name of the plugin (used for diagnostics).
 $plugin->maturity  = MATURITY_STABLE;
 $plugin->release   = '1.0';
+$plugin->supported = [405, 510];        // Supported Moodle versions from 4.5 to 5.10.

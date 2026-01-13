@@ -21,7 +21,7 @@
  * The block is available on web and mobile app.
  *
  * @package    block_chuck
- * @copyright  2025
+ * @copyright  2026 David Castro
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
