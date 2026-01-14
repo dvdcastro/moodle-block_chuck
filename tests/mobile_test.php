@@ -120,7 +120,7 @@ final class mobile_test extends \advanced_testcase {
         $this->assertIsArray($result);
         $this->assertArrayHasKey('templates', $result);
         $this->assertCount(1, $result['templates']);
-        $this->assertStringContainsString('errorloadingjoke', $result['templates'][0]['html']);
+        $this->assertStringContainsString('Error loading joke', $result['templates'][0]['html']);
     }
 
     /**

@@ -24,5 +24,5 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-// No web services needed - jokes are fetched directly in mobile_get_content()
+// No web services needed - jokes are fetched directly in mobile_get_content().
 $functions = [];

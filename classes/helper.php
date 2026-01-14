@@ -59,7 +59,7 @@ class helper {
      */
     public static function get_category_from_block_instance($blockinstance) {
         if ($blockinstance && !empty($blockinstance->configdata)) {
-            $config = unserialize(base64_decode($blockinstance->configdata));
+            $config = @unserialize(base64_decode($blockinstance->configdata));
             if (!empty($config->category)) {
                 $category = clean_param($config->category, PARAM_ALPHANUMEXT);
                 if (!empty($category)) {

@@ -31,6 +31,16 @@ use ReflectionClass;
 final class block_chuck_test extends \advanced_testcase {
 
     /**
+     * Set up before class - require block files.
+     */
+    public static function setUpBeforeClass(): void {
+        global $CFG;
+        require_once($CFG->dirroot . '/blocks/moodleblock.class.php');
+        require_once(__DIR__ . '/../block_chuck.php');
+        parent::setUpBeforeClass();
+    }
+
+    /**
      * Reset the API singleton instance after each test.
      */
     protected function tearDown(): void {
@@ -166,7 +176,7 @@ final class block_chuck_test extends \advanced_testcase {
         $this->assertNotNull($content);
         $this->assertIsObject($content);
         $this->assertObjectHasProperty('text', $content);
-        $this->assertStringContainsString('errorloadingjoke', $content->text);
+        $this->assertStringContainsString('Error loading joke', $content->text);
     }
 
     /**

@@ -33,17 +33,16 @@ use block_chuck\api\chuck_norris_api;
  * Form for editing Chuck Norris Jokes block instances.
  */
 class block_chuck_edit_form extends block_edit_form {
-
     /**
      * Define the form
      *
      * @param object $mform Form object
      */
     protected function specific_definition($mform) {
-        // Header
+        // Header.
         $mform->addElement('header', 'configheader', get_string('blocksettings', 'block'));
 
-        // Category autocomplete - get categories from API singleton
+        // Category autocomplete - get categories from API singleton.
         $api = chuck_norris_api::get_instance();
         $categories = $api->get_categories();
         $categoryoptions = [];
@@ -54,6 +53,6 @@ class block_chuck_edit_form extends block_edit_form {
         $mform->addElement('autocomplete', 'config_category', get_string('configcategory', 'block_chuck'), $categoryoptions);
         $mform->setType('config_category', PARAM_ALPHANUMEXT);
         $mform->addHelpButton('config_category', 'configcategory', 'block_chuck');
-        // No default category - if not selected, jokes will be fetched without category filter
+        // No default category - if not selected, jokes will be fetched without category filter.
     }
 }
